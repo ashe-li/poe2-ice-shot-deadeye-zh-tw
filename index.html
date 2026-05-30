@@ -239,6 +239,16 @@
       <p style="margin:0 0 4px"><span class="callout-label">第二章以後 Act 2+：</span></p>
       <div class="regex">"!Mace|Staff|Spear|Cross|Plate|Cuira|Greathe|Mitts|Greav|Robe|Raime|Circle|Tiara|Vest|Mantl|Crown|Cuffs|Raise|Parry" "s: (am|ri|be|bow)|movem|to.*(int|str)|[edgl] to.att|[3-9]\d% to.*Bow Skill|[2-4]\d% to.*res|[5-9]\d to.*life"</div>
 
+      <p style="margin:16px 0 4px"><span class="callout-label" style="color:var(--green)">⚑ 繁體中文客戶端適用版（比對中文詞綴）</span></p>
+      <p style="font-size:13px;color:var(--tx-dim);margin:0 0 6px">玩<b>繁中客戶端</b>的話，上面英文 regex 會搜不到任何東西——物品詞綴顯示為中文，必須改用下面這版：</p>
+      <p style="margin:0 0 4px"><span class="callout-label">第一章 Act 1（繁中）：</span></p>
+      <div class="regex">"!法杖|矛|十字|錘|招架|板甲|胸甲|長袍|衣|背心|斗篷" "護身符|戒指|腰帶|移動速度|全能力|[3-9]\d%.*弓|[2-4]\d%.*抗性|[5-9]\d.*生命|智慧|力量|弓"</div>
+      <p style="margin:0 0 4px"><span class="callout-label">第二章以後 Act 2+（繁中）：</span></p>
+      <div class="regex">"!法杖|矛|十字|錘|招架|板甲|胸甲|巨盔|厚手套|護脛|長袍|衣|頭環|頭冠|背心|斗篷|王冠|護腕" "護身符|戒指|腰帶|移動速度|全能力|[3-9]\d%.*弓|[2-4]\d%.*抗性|[5-9]\d.*生命|智慧|力量|弓"</div>
+      <div class="warn" style="margin-top:8px">
+        <b>使用須知：</b>後半段（反白條件）可靠；<code>全能力</code> 對應原文 <code>to all Attributes</code>（全能力值），若想改抓「攻擊傷害」相關可替換為 <code>攻擊</code>。<b>前半段排除的基底名（防具／武器）請在繁中商人實測微調</b>——基底命名最易有出入；用 <code>十字</code> 排除十字弓以免誤殺「弓」。最保險的最小版本是只留後半段（拿掉開頭 <code>!…</code> 整段引號），只做正向反白也夠用。
+      </div>
+
       <div class="note" style="margin-top:14px">
         <p style="margin:0 0 8px"><b>正規式中文解析</b>（兩段語法相同，只差排除的防具基底多寡）：</p>
         <p style="margin:0 0 4px"><span class="callout-label">前半段（引號內以 <code>!</code> 開頭）＝ 隱藏清單：</span>把你用不到的基底（base）濾掉，讓商人列表只剩相關物品。</p>
@@ -254,7 +264,7 @@
           <tbody>
             <tr><td><code>s: (am|ri|be|bow)</code></td><td>飾品 / 弓類：護身符（amulet）、戒指（ring）、腰帶（belt）、弓（bow）</td></tr>
             <tr><td><code>movem</code></td><td>移動速度（movement speed）</td></tr>
-            <tr><td><code>[edgl] to.att</code></td><td>附加到攻擊的傷害 / 技能（…to Attack…）</td></tr>
+            <tr><td><code>[edgl] to.att</code></td><td>全能力值 等屬性加成（to all Attributes；繁中對應「全能力」，也可改抓「攻擊」相關詞綴）</td></tr>
             <tr><td><code>[3-9]\d% to.*Bow Skill</code></td><td>30% 以上的弓技能加成（Bow Skill）</td></tr>
             <tr><td><code>[2-4]\d% to.*res</code></td><td>20–49% 抗性（resistance）</td></tr>
             <tr><td><code>[5-9]\d to.*life</code></td><td>50–99 附加生命（flat life）</td></tr>
