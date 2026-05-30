@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashe-li.github.io/poe2-ice-shot-deadeye-zh-tw/sitemap.xml

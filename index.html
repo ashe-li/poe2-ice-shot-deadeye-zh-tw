@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>0.5 冰霜射擊 銳眼 練功指南 — PoE 2 遊俠 Build（繁體中文翻譯）</title>
+<meta name="description" content="Path of Exile 2《冰霜射擊 銳眼（Ice Shot Deadeye）》練功指南完整繁體中文翻譯，涵蓋 lvl 1 ~ 60+ 全六段的裝備、技能寶石、支援寶石、天賦與武器切換配置；遊戲術語譯名取自 poe2db.tw 官方在地化，附繁中↔英術語對照表。原作者 Fubgun，版本 0.5。">
+<meta name="keywords" content="Path of Exile 2,PoE2,流亡黯道2,冰霜射擊,Ice Shot,銳眼,Deadeye,遊俠,Ranger,練功指南,leveling guide,繁體中文,Fubgun,0.5,build,弓箭手">
+<meta name="author" content="原作 Fubgun（Mobalytics）；繁中翻譯 ashe-li">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0e0f12">
+<link rel="canonical" href="https://ashe-li.github.io/poe2-ice-shot-deadeye-zh-tw/">
+<link rel="alternate" hreflang="zh-Hant" href="https://ashe-li.github.io/poe2-ice-shot-deadeye-zh-tw/">
+<link rel="alternate" hreflang="en" href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide">
+<link rel="alternate" hreflang="x-default" href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="0.5 冰霜射擊 銳眼 練功指南 — PoE 2 遊俠 Build（繁體中文翻譯）">
+<meta property="og:description" content="PoE 2《冰霜射擊 銳眼》練功指南完整繁體中文翻譯，lvl 1~60+ 全六段裝備／寶石／天賦配置，術語譯名取自 poe2db.tw 官方在地化。">
+<meta property="og:url" content="https://ashe-li.github.io/poe2-ice-shot-deadeye-zh-tw/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="PoE 2 練功指南繁中翻譯">
+<meta property="article:author" content="Fubgun">
+<meta property="article:published_time" content="2026-05-30">
+<meta property="article:section" content="Path of Exile 2 Build Guide">
+<meta property="article:tag" content="Ice Shot Deadeye">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="0.5 冰霜射擊 銳眼 練功指南（繁體中文翻譯）">
+<meta name="twitter:description" content="PoE 2《冰霜射擊 銳眼》練功指南完整繁中翻譯，lvl 1~60+ 全六段配置，術語對照 poe2db.tw 官方在地化。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "0.5 冰霜射擊 銳眼 練功指南（繁體中文翻譯）",
+  "alternativeHeadline": "0.5 Ice Shot Deadeye Leveling Guide (Traditional Chinese translation)",
+  "inLanguage": "zh-Hant-TW",
+  "description": "Path of Exile 2《冰霜射擊 銳眼》練功指南完整繁體中文翻譯，涵蓋 lvl 1~60+ 全六段裝備、技能寶石、天賦與武器切換配置，術語譯名取自 poe2db.tw 官方在地化。",
+  "datePublished": "2026-05-30",
+  "dateModified": "2026-05-30",
+  "author": { "@type": "Person", "name": "Fubgun", "url": "https://mobalytics.gg/poe-2/profile/fubgun" },
+  "translator": { "@type": "Person", "name": "ashe-li" },
+  "publisher": { "@type": "Person", "name": "ashe-li" },
+  "isBasedOn": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
+  "about": "Path of Exile 2 Ice Shot Deadeye build leveling guide",
+  "keywords": "Path of Exile 2, PoE2, Ice Shot, Deadeye, Ranger, 冰霜射擊, 銳眼, 遊俠, 練功指南",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://ashe-li.github.io/poe2-ice-shot-deadeye-zh-tw/" }
+}
+</script>
+<style>
+  :root{
+    --bg:#0e0f12; --bg2:#15171c; --bg3:#1c1f26; --line:#2a2e38;
+    --tx:#d7dae0; --tx-dim:#9aa0ad; --tx-faint:#6b7280;
+    --gold:#e8b766; --amber:#f0a83a;
+    --skill:#ffcf6b;        /* 主動技能 */
+    --support:#5fd3b6;      /* 支援寶石 */
+    --item:#e08a3c;         /* 物品基底 */
+    --curr:#caa86a;         /* 通貨 */
+    --area:#7fb6e8;         /* 地區 */
+    --red:#e2706a; --redbg:#2a1717;
+    --green:#7fc98a;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--tx);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+    line-height:1.75; font-size:16px;
+  }
+  a{color:var(--area); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 24px;}
+  .layout{display:grid; grid-template-columns:1fr 248px; gap:40px; align-items:start;}
+  @media(max-width:900px){ .layout{grid-template-columns:1fr} aside{display:none!important} }
+
+  header.hero{
+    background:linear-gradient(160deg,#1b1410 0%,#101319 55%,#0c1016 100%);
+    border-bottom:1px solid var(--line); padding:40px 0 32px;
+  }
+  .eyebrow{color:var(--gold); letter-spacing:.18em; font-size:12px; text-transform:uppercase; margin:0 0 8px}
+  h1.title{font-size:34px; line-height:1.25; margin:0 0 16px; color:#fff; font-weight:800}
+  .tags{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 18px}
+  .tag{background:var(--bg3); border:1px solid var(--line); color:var(--tx-dim);
+    padding:3px 11px; border-radius:999px; font-size:12.5px}
+  .tag.cls{border-color:#5a4a2a; color:var(--gold)}
+  .meta{color:var(--tx-dim); font-size:14px; display:flex; flex-wrap:wrap; gap:18px; align-items:center}
+  .meta b{color:var(--tx)}
+  .src{margin-top:14px; font-size:13px; color:var(--tx-faint)}
+  .src a{color:var(--gold)}
+
+  main{padding:36px 0 80px}
+  section{margin:0 0 40px; scroll-margin-top:20px}
+  h2.sec{font-size:23px; color:#fff; margin:0 0 16px; padding-bottom:10px;
+    border-bottom:1px solid var(--line); display:flex; align-items:center; gap:10px}
+  h2.sec .num{color:var(--gold); font-size:15px; font-weight:700; background:var(--bg3);
+    border:1px solid var(--line); border-radius:6px; padding:1px 9px}
+  h3.sub{font-size:18px; color:var(--amber); margin:26px 0 10px}
+  h4.sub2{font-size:15.5px; color:var(--gold); margin:18px 0 8px}
+  p{margin:0 0 12px}
+  ul,ol{margin:0 0 14px; padding-left:22px}
+  li{margin:4px 0}
+  .en{color:var(--tx-faint); font-size:.86em; font-style:normal}
+
+  /* term colors */
+  .sk{color:var(--skill); font-weight:600}
+  .sp{color:var(--support); font-weight:600}
+  .it{color:var(--item); font-weight:600}
+  .cu{color:var(--curr); font-weight:600}
+  .ar{color:var(--area); font-weight:600}
+
+  .card{background:var(--bg2); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:0 0 16px}
+  .note{background:var(--bg3); border-left:3px solid var(--gold); border-radius:0 8px 8px 0; padding:12px 16px; margin:0 0 14px}
+  .warn{background:var(--redbg); border-left:3px solid var(--red); border-radius:0 8px 8px 0; padding:12px 16px; margin:0 0 14px}
+  .warn b{color:var(--red)}
+  .callout-label{display:inline-block; font-weight:700; color:var(--gold); margin-right:6px}
+
+  /* bracket nav */
+  .brackets{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px}
+  .brackets a{background:var(--bg3); border:1px solid var(--line); color:var(--tx-dim);
+    padding:6px 13px; border-radius:8px; font-size:13.5px; font-weight:600}
+  .brackets a:hover{border-color:var(--gold); color:var(--gold); text-decoration:none}
+
+  .lvlband{background:var(--bg2); border:1px solid var(--line); border-radius:14px; padding:6px 22px 20px; margin:0 0 26px; scroll-margin-top:16px}
+  .lvlband > h3{position:sticky; top:0; background:linear-gradient(var(--bg2),var(--bg2) 70%,transparent);
+    padding:14px 0 8px; font-size:19px; color:#fff; margin:0 0 6px; border-bottom:1px solid var(--line); z-index:2}
+  .lvlband > h3 .b{color:var(--gold)}
+  .req{color:var(--tx-dim); font-size:13.5px; margin:4px 0 14px}
+  .req span{display:inline-block; background:var(--bg3); border:1px solid var(--line); border-radius:6px; padding:1px 8px; margin-right:6px}
+
+  table{width:100%; border-collapse:collapse; margin:6px 0 14px; font-size:14.5px}
+  th,td{text-align:left; padding:9px 11px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{color:var(--tx-dim); font-weight:600; font-size:12.5px; letter-spacing:.04em; text-transform:uppercase; background:var(--bg3)}
+  td:first-child{width:34px; color:var(--tx-faint); text-align:center}
+  .gem-main{white-space:nowrap}
+  .setbadge{display:inline-block; font-size:11px; color:var(--tx-faint); border:1px solid var(--line); border-radius:5px; padding:0 6px; margin-left:6px}
+  .supports{color:var(--support)}
+  .supports .x{color:var(--tx-faint)}
+
+  .regex{background:#0a0c10; border:1px solid var(--line); border-radius:8px; padding:12px 14px;
+    font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace; font-size:12.5px; color:#bcd; overflow-x:auto;
+    white-space:pre-wrap; word-break:break-all; margin:6px 0 10px}
+
+  /* aside TOC */
+  aside{position:sticky; top:18px}
+  .toc{background:var(--bg2); border:1px solid var(--line); border-radius:12px; padding:16px 16px}
+  .toc h5{margin:0 0 10px; color:var(--tx-dim); font-size:12px; letter-spacing:.1em; text-transform:uppercase}
+  .toc ol{list-style:none; margin:0; padding:0; counter-reset:t}
+  .toc li{margin:0}
+  .toc a{display:block; color:var(--tx-dim); font-size:13.5px; padding:5px 6px; border-radius:6px}
+  .toc a:hover{background:var(--bg3); color:var(--gold); text-decoration:none}
+
+  /* glossary */
+  .gloss{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:6px 22px; margin:8px 0}
+  .gloss .row{display:flex; justify-content:space-between; gap:10px; border-bottom:1px dotted var(--line); padding:5px 2px; font-size:14px}
+  .gloss .row .e{color:var(--tx-faint); font-size:.9em}
+  .gcat{color:var(--amber); font-size:15px; margin:18px 0 6px; font-weight:700}
+
+  .legend{display:flex; flex-wrap:wrap; gap:14px; margin:0 0 24px; font-size:13px; color:var(--tx-dim)}
+  .legend span{display:inline-flex; align-items:center; gap:6px}
+  .dot{width:11px;height:11px;border-radius:3px;display:inline-block}
+  footer{border-top:1px solid var(--line); padding:24px 0 60px; color:var(--tx-faint); font-size:13px}
+  .disc{background:var(--bg2); border:1px solid var(--line); border-radius:10px; padding:14px 18px; font-size:13px; color:var(--tx-dim); margin:0 0 18px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">PoE 2 Build · 練功指南（繁體中文翻譯）</p>
+    <h1 class="title">0.5 冰霜射擊 銳眼 練功指南<br><span style="font-size:18px;color:var(--tx-dim);font-weight:600">0.5 Ice Shot Deadeye Leveling Guide</span></h1>
+    <div class="tags">
+      <span class="tag cls">遊俠 Ranger</span>
+      <span class="tag cls">銳眼 Deadeye</span>
+      <span class="tag">起手 Starter</span>
+      <span class="tag">速衝練等 Speed Leveling</span>
+      <span class="tag">已驗證 Verified</span>
+      <span class="tag">0.5 RotA</span>
+    </div>
+    <div class="meta">
+      <span>作者 <b>Fubgun</b></span>
+      <span>更新於 <b>2026-05-30</b></span>
+      <span>2.1K 收藏</span>
+    </div>
+    <p class="src">
+      原文來源：<a href="https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide" target="_blank">mobalytics.gg — Ice Shot Deadeye Leveling Guide</a>
+      ｜ 術語譯名對照：<a href="https://poe2db.tw/tw/" target="_blank">poe2db.tw</a>（官方繁中在地化）
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="layout">
+<main>
+
+  <div class="legend">
+    <span><i class="dot" style="background:var(--skill)"></i>主動技能</span>
+    <span><i class="dot" style="background:var(--support)"></i>支援寶石</span>
+    <span><i class="dot" style="background:var(--item)"></i>物品 / 基底</span>
+    <span><i class="dot" style="background:var(--curr)"></i>通貨</span>
+    <span><i class="dot" style="background:var(--area)"></i>地區</span>
+  </div>
+
+  <!-- 1. Build Overview -->
+  <section id="overview">
+    <h2 class="sec"><span class="num">1</span> 總覽 Build Overview</h2>
+    <p>這是我的 <span class="sk">冰霜射擊<span class="en">（Ice Shot）</span></span> 銳眼練功指南，跑完劇情（campaign）後請切換到終局（endgame）指南。</p>
+    <ul>
+      <li>終局指南：<a href="https://mobalytics.gg/poe-2/profile/fubgun/builds/0-5-fubgun-ice-shot-deadeye" target="_blank">mobalytics.gg/poe-2/profile/fubgun/builds/0-5-fubgun-ice-shot-deadeye</a></li>
+    </ul>
+    <p>雖然這是 <span class="sk">冰霜射擊</span> 的練功指南，但很可惜這個技能要到 <b>31 等</b>才能解鎖，所以一開始你得先用 <span class="sk">閃電箭矢<span class="en">（Lightning Arrow）</span></span> 和 <span class="sk">雷霆之杖<span class="en">（Lightning Rod）</span></span>。</p>
+
+    <div class="card">
+      <h4 class="sub2">商人篩選正規式（Vendor regex）</h4>
+      <p style="font-size:13.5px;color:var(--tx-dim);margin-bottom:6px">把下面字串複製貼到商人視窗，就能快速看出哪些物品值得買。（正規式為遊戲內語法，保留原文不翻譯）</p>
+      <p style="margin:0 0 4px"><span class="callout-label">第一章 Act 1：</span></p>
+      <div class="regex">"!Mace|Staff|Spear|Cross|Plate|Cuira|Robe|Raime|Vest|Mantl|Raise|Parry" "s: (am|ri|be|bow)|movem|[edgl] to.att|[3-9]\d% to.*Bow Skill|[2-4]\d% to.*res|[5-9]\d to.*life|to.*(int|str)"</div>
+      <p style="margin:0 0 4px"><span class="callout-label">第二章以後 Act 2+：</span></p>
+      <div class="regex">"!Mace|Staff|Spear|Cross|Plate|Cuira|Greathe|Mitts|Greav|Robe|Raime|Circle|Tiara|Vest|Mantl|Crown|Cuffs|Raise|Parry" "s: (am|ri|be|bow)|movem|to.*(int|str)|[edgl] to.att|[3-9]\d% to.*Bow Skill|[2-4]\d% to.*res|[5-9]\d to.*life"</div>
+    </div>
+
+    <p>跟著這個練功濾鏡（leveling filter）走：<a href="https://www.pathofexile.com/item-filter/orPBmkto" target="_blank">pathofexile.com/item-filter/orPBmkto</a>（按下 follow、進遊戲後就會出現在你的濾鏡清單裡）。</p>
+
+    <div class="note">
+      <span class="callout-label">前期 Boss 擊殺順序（順暢體驗）：</span>
+      吞噬者<span class="en">（Devourer，泥沼陋居 Mud Burrow）</span> ＞ 冷女巫<span class="en">（cold witch，皆伐 Clearfell）</span> ＞ 小屋女巫<span class="en">（hut witch，葛瑞爾林 Grelwood）</span> ＞ 鏽王<span class="en">（rust king，赤谷 The Red Vale）</span>。
+      若你比較有經驗，吞噬者可以跳過。
+      <div style="font-size:12.5px;color:var(--tx-faint);margin-top:6px">＊「冷女巫 / 小屋女巫 / 鏽王」為作者對該地區頭目的暱稱，非官方名稱。</div>
+    </div>
+    <div class="note">
+      <span class="callout-label">前期支援寶石順序：</span>
+      <span class="sp">疾速攻擊 I<span class="en">（Rapid Attacks I）</span></span>（接閃電箭矢）→
+      <span class="sp">元素武裝 I<span class="en">（Elemental Armament I）</span></span>（接閃電箭矢）→
+      <span class="sp">集中範圍<span class="en">（Concentrated Area）</span></span>（接雷霆之杖）→
+      第二顆 <span class="sp">元素武裝 I</span>
+    </div>
+  </section>
+
+  <!-- 2. Build Variants / bracket nav -->
+  <section id="variants">
+    <h2 class="sec"><span class="num">2</span> 版本分段 Build Variants</h2>
+    <p>本指南依等級分為 6 段，各段的裝備、技能寶石、天賦配置都不同。點擊跳到對應段落：</p>
+    <div class="brackets">
+      <a href="#b1">lvl 1-14</a>
+      <a href="#b2">lvl 15-23</a>
+      <a href="#b3">lvl 24-30</a>
+      <a href="#b4">lvl 31-41</a>
+      <a href="#b5">lvl 42-59</a>
+      <a href="#b6">lvl 60+</a>
+    </div>
+
+    <div class="card">
+      <h4 class="sub2">全段共通的裝備原則（Equipment — 通用）</h4>
+      <ul>
+        <li><b>藥劑 Flask：</b>整個劇情期間持續升級你的生命 / 魔力藥劑，達到下一階等級需求時就到商人買新的（等級門檻：10、16、23、30、40、50、60）。</li>
+        <li><b>箭袋 Quiver：</b>挑帶 +技能等級、且大量「附加傷害」（flat damage）的，基底（base）不太重要。</li>
+        <li><b>靴子 Boots：</b>靴子上的移動速度極為重要，找得到就拿，每 1-2 等去翻一次商人。我絕不會換掉有移動速度的靴子，只會換成另一雙同樣有移速的。</li>
+        <li><b>其他裝備：</b>盡量穿閃避（evasion）或閃避 / 能量護盾混合（evasion/ES hybrid）裝，但當下哪件最好就穿哪件。頭盔 / 腰帶 / 護身符是補屬性的好欄位（力量放腰帶、敏捷或智慧放頭盔）。</li>
+        <li>除此之外就是找生命 / 抗性，但手套 / 戒指上的「附加傷害」最重要。閃避高的胸甲在防禦上也很不錯。</li>
+      </ul>
+      <div class="warn">
+        <b>！！！重要！！！</b> 永遠把帶「品質」的武器分解（salvage）以取得 <span class="cu">磨刀石<span class="en">（Blacksmith's Whetstone）</span></span>，並永遠把帶插槽（sockets）的物品分解以取得 <span class="cu">巧匠石<span class="en">（Artificer's Orb）</span></span>。這對整個劇情期間的裝備升級極其重要。
+      </div>
+      <p style="margin:0;color:var(--tx-dim);font-size:13.5px">我個人也偏好把所有稀有物（rare）賣給商人換金幣，留到第三、四章去賭裝（gamble）換更好的裝備。</p>
+    </div>
+  </section>
+
+  <!-- ============ Bracket 1 ============ -->
+  <section id="gear-gems">
+    <h2 class="sec"><span class="num">3-5</span> 各等級段：裝備 · 技能寶石 · 天賦</h2>
+    <p style="color:var(--tx-dim);font-size:14px;margin-bottom:18px">＊裝備格內的物品在原網站以遊戲圖示呈現、無文字名稱，故此處以「插槽 + 作者說明」表示。升華（Ascendancy）順序全段相同：<span class="sp">投射物近接專精<span class="en">（Projectile Proximity Specialisation，即 point blank 近距離）</span></span> → <span class="sp">無限彈藥<span class="en">（Endless Munitions）</span></span> → <span class="sp">集風<span class="en">（Gathering Winds）</span></span>。</p>
+
+    <!-- b1 -->
+    <div class="lvlband" id="b1">
+      <h3>等級 <span class="b">1 – 14</span></h3>
+      <div class="req">支援寶石屬性需求：<span>力 Str 10</span><span>敏 Dex 5</span><span>智 Int 10</span> · 天賦點 Main 106 / 123</div>
+
+      <h4 class="sub2">技能寶石 Skill Gems</h4>
+      <table>
+        <thead><tr><th>#</th><th>主技能</th><th>支援寶石</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="gem-main"><span class="sk">閃電箭矢</span><span class="en"> Lightning Arrow</span></td><td class="supports"><span class="sp">疾速攻擊 I</span> <span class="x">·</span> <span class="sp">元素武裝 I</span></td></tr>
+          <tr><td>2</td><td class="gem-main"><span class="sk">雷霆之杖</span><span class="en"> Lightning Rod</span></td><td class="supports"><span class="sp">集中範圍</span> <span class="x">·</span> <span class="sp">元素武裝 I</span></td></tr>
+          <tr><td>3</td><td class="gem-main"><span class="sk">寒霜爆</span><span class="en"> Frost Bomb</span></td><td class="supports">—</td></tr>
+          <tr><td>4</td><td class="gem-main"><span class="sk">閃電之捷</span><span class="en"> Herald of Thunder</span></td><td class="supports"><span class="sp">集中範圍</span></td></tr>
+          <tr><td>5</td><td class="gem-main"><span class="sk">彈幕</span><span class="en"> Barrage</span></td><td class="supports">—</td></tr>
+          <tr><td>6</td><td class="gem-main"><span class="sk">冰鏃箭矢</span><span class="en"> Ice-Tipped Arrows</span></td><td class="supports">—</td></tr>
+          <tr><td>7</td><td class="gem-main"><span class="sk">猛撲</span><span class="en"> Pounce</span></td><td class="supports">—</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sub2">裝備重點 Equipment</h4>
+      <p>第一章裡，裝備帶「攻擊附加傷害」（flat damage to attacks，元素或物理皆可，哪個 DPS 最高就用哪個）非常重要。<b>11 等</b>時你要弄一把 <span class="it">守護者之弓<span class="en">（Warden Bow）</span></span>——只要找掉落或商人賣的最高 DPS 那把即可。這把弓不要花任何資源去製作，因為你要在 <b>16 等</b>做一把帶 2 插槽的「6 詞綴」<span class="it">反曲弓<span class="en">（Recurve Bow）</span></span>。所以請存好你的 <span class="cu">巧匠石</span>、<span class="cu">崇高石<span class="en">（Exalts）</span></span>、<span class="cu">富豪石<span class="en">（Regals）</span></span> 和 <span class="cu">點金石<span class="en">（Alchemy Orbs）</span></span>。</p>
+      <p>記得在 <span class="ar">赤谷</span> 拿一把 <span class="it">短弓<span class="en">（Shortbow）</span></span>，並在打鏽王前先練到 5 等。弓 / 箭袋一拿到就用 <span class="cu">蛻變石 / 增幅石<span class="en">（Trans/Aug）</span></span> 強化。</p>
+      <p>另外每 1-2 等去城鎮商人翻一下有「附加傷害」的手套——本 build 在第一、二章每一個附加傷害來源都極為關鍵。</p>
+
+      <h4 class="sub2">寶石取得與運用 Skill Gem Notes</h4>
+      <p>擊殺吞噬者後拿 <span class="sp">疾速攻擊 I</span>，擊殺小屋女巫後拿 <span class="sp">元素武裝 I</span>。</p>
+      <p>前期支援寶石不足時，打 Boss 要把 <span class="sp">元素武裝 I</span> 從閃電箭矢「換手」到雷霆之杖上，這對 Boss 傷害非常重要；或在你力量不夠同時用兩顆時也這樣做。</p>
+      <p>先拿 <span class="sk">雷霆之杖</span>，再拿 <span class="sk">寒霜爆</span>（在打吞噬者 / 冷女巫前兩個都該有了；皆伐裡有個寶箱固定掉一顆 1 級技能寶石）。</p>
+      <p><span class="sk">閃電之捷</span> 仍是你理想的精魂寶石（spirit gem），因為你要到 31 等才能換成 <span class="sk">冰霜射擊</span>，屆時你也會有另一顆精魂寶石可放 <span class="sk">冰霜之捷<span class="en">（Herald of Ice）</span></span>。</p>
+      <p><span class="sk">猛撲</span> 用於位移，有多的技能寶石就拿。我通常在第二章中段或第三章把它捨棄，因為技能欄位會不夠。要用它你的副手得放一把護身符類武器（talisman），很好找（用低等的以降低力量需求）。不過這是選用的，想少按幾個鍵可以跳過。</p>
+      <div class="warn"><b>—— 重要！！！！</b> 因為我們在 <b>24 等</b>會做一次小換招（mini skill swap），你得預留一些未切割（uncut）技能寶石 / 支援寶石。換招前<b>不要</b>使用任何 6 級或 7 級的未切割寶石。</div>
+    </div>
+
+    <!-- b2 -->
+    <div class="lvlband" id="b2">
+      <h3>等級 <span class="b">15 – 23</span></h3>
+      <div class="req">支援寶石屬性需求：<span>力 Str 15</span><span>敏 Dex 5</span><span>智 Int 15</span> · 天賦點 Main 94 / 123</div>
+
+      <h4 class="sub2">技能寶石 Skill Gems</h4>
+      <table>
+        <thead><tr><th>#</th><th>主技能</th><th>支援寶石</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="gem-main"><span class="sk">閃電箭矢</span><span class="en"> Lightning Arrow</span></td><td class="supports"><span class="sp">疾速攻擊 I</span> <span class="x">·</span> <span class="sp">元素武裝 I</span></td></tr>
+          <tr><td>2</td><td class="gem-main"><span class="sk">雷霆之杖</span><span class="en"> Lightning Rod</span></td><td class="supports"><span class="sp">集中範圍</span> <span class="x">·</span> <span class="sp">元素武裝 I</span></td></tr>
+          <tr><td>3</td><td class="gem-main"><span class="sk">寒霜爆</span><span class="en"> Frost Bomb</span></td><td class="supports">—</td></tr>
+          <tr><td>4</td><td class="gem-main"><span class="sk">閃電之捷</span><span class="en"> Herald of Thunder</span></td><td class="supports"><span class="sp">集中範圍</span> <span class="x">·</span> <span class="sp">元素武裝 I</span></td></tr>
+          <tr><td>5</td><td class="gem-main"><span class="sk">彈幕</span><span class="en"> Barrage</span></td><td class="supports">—</td></tr>
+          <tr><td>6</td><td class="gem-main"><span class="sk">冰鏃箭矢</span><span class="en"> Ice-Tipped Arrows</span></td><td class="supports"><span class="sp">增幅光環 I</span></td></tr>
+          <tr><td>7</td><td class="gem-main"><span class="sk">猛撲</span><span class="en"> Pounce</span></td><td class="supports">—</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sub2">裝備重點 Equipment</h4>
+      <p><b>弓 Bow：</b>一到 <b>16 等</b>就做一把好的 <span class="it">反曲弓</span>。這把武器會用到 <b>33 等</b>，所以資源全押下去：用點金石 / 富豪石 / 崇高石做到 6 詞綴。可以用蛻變 / 增幅試幾種不同基底，若開出高階前綴（prefix），就富豪石（regal）後三次崇高石灌注（triple exalt slam）（若有撿到精華也可用 <span class="cu">精髓<span class="en">（Essence）</span></span> 取代富豪石）。</p>
+      <p><b>弓的等級升級節點：</b>16 等做 <span class="it">反曲弓</span>；物品等級（ilvl）33 拿 T6 附加傷害（可用 <span class="it">雙弦弓<span class="en">（Dualstring Bow）</span></span> 或 <span class="it">教徒之弓<span class="en">（Cultist Bow）</span></span>——雖然這不是混沌 build，但教徒之弓 DPS 很好），製作前確認 ilvl 已達 33（按住 Alt 看物品）；最後在 46 等做 <span class="it">砲火弓<span class="en">（Artillery Bow）</span></span> 並拿 T5 附加傷害（一樣製作前確認 ilvl 46）。這是你劇情期間的 3 把主力弓，每個等級都全力投資，灌崇高石 / 用巧匠石前先確認弓夠好（高階 %物理或更高階附加傷害）。</p>
+
+      <h4 class="sub2">寶石取得與運用 Skill Gem Notes</h4>
+      <p><span class="sk">猛撲</span> 用於位移，有多的技能寶石就拿（同上：副手要放護身符類武器，用低等的降需求）。</p>
+      <p><span class="sk">冰鏃箭矢</span> 的支援寶石優先度較低，可用 <span class="sp">增幅光環 I</span> 或 <span class="sp">元素武裝 I</span>，兩者都好，看你當下的屬性。但偏好增幅光環。</p>
+      <div class="warn"><b>—— 重要！！！！</b> 因為我們在 <b>22 等</b>會做一次小換招，你得預留一些未切割技能 / 支援寶石。換招前<b>不要</b>使用任何 6 級或 7 級的未切割寶石。把你的第一顆 <span class="cu">低階工匠石<span class="en">（Lesser Jeweller's Orb）</span></span> 留給 <span class="sk">狙擊<span class="en">（Snipe）</span></span>（24 等換成狙擊），第二顆留給 <span class="sk">冰霜射擊</span>（31 等）。</div>
+    </div>
+
+    <!-- b3 -->
+    <div class="lvlband" id="b3">
+      <h3>等級 <span class="b">24 – 30</span></h3>
+      <div class="req">支援寶石屬性需求：<span>力 Str 25</span><span>敏 Dex 10</span><span>智 Int 25</span> · 天賦點 Main 86 / 123</div>
+
+      <h4 class="sub2">技能寶石 Skill Gems</h4>
+      <table>
+        <thead><tr><th>#</th><th>主技能</th><th>支援寶石</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="gem-main"><span class="sk">閃電箭矢</span><span class="en"> Lightning Arrow</span></td><td class="supports"><span class="sp">疾速攻擊 I</span> <span class="x">·</span> <span class="sp">元素武裝 I</span></td></tr>
+          <tr><td>2</td><td class="gem-main"><span class="sk">狙擊</span><span class="en"> Snipe</span></td><td class="supports"><span class="sp">集中範圍</span> <span class="x">·</span> <span class="sp">機會之窗 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span></td></tr>
+          <tr><td>3</td><td class="gem-main"><span class="sk">冰凍印記</span><span class="en"> Freezing Mark</span></td><td class="supports"><span class="sp">延長持續時間 I</span></td></tr>
+          <tr><td>4</td><td class="gem-main"><span class="sk">閃電之捷</span><span class="en"> Herald of Thunder</span></td><td class="supports"><span class="sp">集中範圍</span> <span class="x">·</span> <span class="sp">元素武裝 I</span></td></tr>
+          <tr><td>5</td><td class="gem-main"><span class="sk">彈幕</span><span class="en"> Barrage</span></td><td class="supports">—</td></tr>
+          <tr><td>6</td><td class="gem-main"><span class="sk">冰鏃箭矢</span><span class="en"> Ice-Tipped Arrows</span></td><td class="supports"><span class="sp">增幅光環 I</span> <span class="x">·</span> <span class="sp">元素武裝 I</span></td></tr>
+          <tr><td>7</td><td class="gem-main"><span class="sk">凍結齊射</span><span class="en"> Freezing Salvo</span></td><td class="supports"><span class="sp">冰凍</span> <span class="x">·</span> <span class="sp">集中範圍</span></td></tr>
+          <tr><td>8</td><td class="gem-main"><span class="sk">寒霜爆</span><span class="en"> Frost Bomb</span></td><td class="supports">—</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sub2">裝備重點 Equipment</h4>
+      <p>弓的進程同上段（16 等反曲弓 → ilvl 33 雙弦弓 / 教徒之弓 → 46 等砲火弓），持續全力投資三把主力弓。</p>
+
+      <h4 class="sub2">寶石取得與運用 Skill Gem Notes</h4>
+      <div class="note">
+        <span class="callout-label">低階工匠石優先序：</span><span class="sk">狙擊</span> → <span class="sk">冰霜射擊</span> → <span class="sk">冰凍印記</span> → <span class="sk">冰霜之捷</span><br>
+        <span class="callout-label">品質優先序：</span><span class="sk">冰凍印記</span> → <span class="sk">冰霜之捷</span> → <span class="sk">狙擊</span>
+      </div>
+      <p>這是劇情中唯一一次大換招（<b>31 等</b>把 <span class="sk">閃電箭矢</span> 換成 <span class="sk">冰霜射擊</span>）。一開始按鍵是有點多，但熟了之後其實還好。</p>
+      <p>這次換招至少需要 3 顆技能寶石（一顆 7 級、兩顆 5 或 6 級）和 4-5 顆支援寶石。練等時請務必存好這些寶石，通常 24 等左右就會有多的。注意那顆 7 級寶石<b>必須</b>是 <span class="sk">冰凍印記</span>——這技能對冰凍敵人極為關鍵，同時還給予巨大的傷害增益。若你有第二顆 7 級寶石，就放 <span class="sk">狙擊</span>。</p>
+      <p><span class="sk">狙擊</span> 永遠保持在你能取得的最高寶石等級；<span class="sk">閃電箭矢</span> 練到 7 級就停（之後別再升，因為你在第三章解鎖 9 級寶石後就會換成冰霜射擊）。</p>
+      <p><span class="sk">寒霜爆</span> 只有等級夠高才有效：3 級影響 25 等以下的敵人、4 級到 29、5 級到 32（所以 5 級就能涵蓋整個第二章）。你會在第二章中段或第三章開頭捨棄它，因為智慧不足以繼續升級；若你覺得按鍵太多，換成 <span class="sk">狙擊</span> 時就可以丟掉它。</p>
+      <p>若覺得冰凍累積（freeze buildup）不夠，記得持續使用 <span class="sk">冰鏃箭矢</span>，因為它會觸發 <span class="sk">冰雹<span class="en">（Hail）</span></span> 效果。你也可以用 <span class="sk">逃脫之矢<span class="en">（Escape Shot）</span></span> 幫助冰凍累積，但我每次跑都沒用到。</p>
+      <p>核心目標就是：凍住 Boss，在完美時機按 <span class="sk">彈幕</span> 接 <span class="sk">狙擊</span>。（若你不擅長狙擊的時機，可以把 <span class="sp">機會之窗 I</span> 換成 <span class="sp">元素專注<span class="en">（Elemental Focus）</span></span>，不過其實沒那麼難。）</p>
+      <div class="note"><span class="callout-label">Boss 連段：</span>Boss 出現前先放 <span class="sk">冰鏃箭矢</span> → 施放 <span class="sk">冰凍印記</span> → 射 <span class="sk">閃電箭矢</span> 3-4 次 → 施放 <span class="sk">凍結齊射</span>。若 Boss 還沒凍住，持續用逃脫之矢 / 齊射直到凍結。一旦凍住，<span class="sk">彈幕</span> 接 <span class="sk">狙擊</span>。</div>
+      <p><span class="callout-label">一般清怪：</span>我就用 <span class="sk">冰鏃箭矢</span>、<span class="sk">冰凍印記</span>（當額外增益）和 <span class="sk">閃電箭矢</span>（因為冰雹效果，閃電箭矢會凍住普通怪以觸發印記增益）。</p>
+      <p>雖然我自己沒用，但若你覺得冰凍累積吃緊，<span class="sk">逃脫之矢</span> 也能幫忙。不過 <span class="sk">凍結齊射</span> 加 <span class="sk">冰鏃箭矢</span> 應該綽綽有餘。到 31 等後冰凍敵人會變得超簡單，因為 <span class="sk">冰霜射擊</span> 有巨大的冰凍累積；不過 <span class="sk">閃電箭矢</span> 配 <span class="sk">冰鏃箭矢</span> 也夠用了。</p>
+    </div>
+
+    <!-- b4 -->
+    <div class="lvlband" id="b4">
+      <h3>等級 <span class="b">31 – 41</span></h3>
+      <div class="req">支援寶石屬性需求：<span>力 Str 25</span><span>敏 Dex 15</span><span>智 Int 45</span> · 天賦點 Main 80 / 123（武器組 Set 1 / Set 2 各 10）</div>
+
+      <h4 class="sub2">技能寶石 Skill Gems</h4>
+      <table>
+        <thead><tr><th>#</th><th>主技能</th><th>支援寶石</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="gem-main"><span class="sk">冰霜射擊</span><span class="setbadge">Set 1</span><span class="en"> Ice Shot</span></td><td class="supports"><span class="sp">疾速攻擊 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span> <span class="x">·</span> <span class="sp">霜咬 I</span></td></tr>
+          <tr><td>2</td><td class="gem-main"><span class="sk">狙擊</span><span class="setbadge">Set 1</span><span class="en"> Snipe</span></td><td class="supports"><span class="sp">集中範圍</span> <span class="x">·</span> <span class="sp">機會之窗 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span></td></tr>
+          <tr><td>3</td><td class="gem-main"><span class="sk">冰凍印記</span><span class="setbadge">Set 2</span><span class="en"> Freezing Mark</span></td><td class="supports"><span class="sp">延長持續時間 I</span> <span class="x">·</span> <span class="sp">汲取印記</span> <span class="x">·</span> <span class="sp">永恆印記</span></td></tr>
+          <tr><td>4</td><td class="gem-main"><span class="sk">冰霜之捷</span><span class="en"> Herald of Ice</span></td><td class="supports"><span class="sp">增幅光環 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span> <span class="x">·</span> <span class="sp">元素專注</span></td></tr>
+          <tr><td>5</td><td class="gem-main"><span class="sk">彈幕</span><span class="setbadge">Set 1</span><span class="en"> Barrage</span></td><td class="supports"><span class="sp">冷卻時間恢復 I</span></td></tr>
+          <tr><td>6</td><td class="gem-main"><span class="sk">冰鏃箭矢</span><span class="setbadge">Set 1</span><span class="en"> Ice-Tipped Arrows</span></td><td class="supports"><span class="sp">增幅光環 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span></td></tr>
+          <tr><td>7</td><td class="gem-main"><span class="sk">凍結齊射</span><span class="setbadge">Set 1</span><span class="en"> Freezing Salvo</span></td><td class="supports"><span class="sp">冰凍</span> <span class="x">·</span> <span class="sp">集中範圍</span></td></tr>
+          <tr><td>8</td><td class="gem-main"><span class="sk">戰鬥狂怒</span><span class="en"> Combat Frenzy</span></td><td class="supports">—</td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sub2">裝備重點 Equipment</h4>
+      <p><b>弓 Bow：</b>一到 <b>33 等</b>就做一把好的 <span class="it">雙弦弓</span> 或 <span class="it">教徒之弓</span>。這把會用到 <b>46 等</b>，所以資源全押：點金石 / 富豪石 / 崇高石做到 6 詞綴。用蛻變 / 增幅試幾種基底，開出高階前綴就富豪石後三崇高石灌注（或用精華取代富豪石）。確認弓是 ilvl 33，這對能開出哪些詞綴很重要；由於教徒之弓在第三章較常見，你多半最後會是教徒之弓。一般用 <span class="cu">鍛鐵符文<span class="en">（Iron Rune）</span></span>，但記得留 1 顆給 46 等的 <span class="it">砲火弓</span>。</p>
+      <p>你最後一次弓升級是在 <b>46 等</b>的 <span class="it">砲火弓</span>，若詞綴開得好會是巨大的升級。</p>
+
+      <h4 class="sub2">寶石取得與運用 Skill Gem Notes</h4>
+      <div class="note">
+        <span class="callout-label">低階工匠石優先序：</span><span class="sk">狙擊</span> → <span class="sk">冰霜射擊</span> → <span class="sk">冰凍印記</span> → <span class="sk">冰霜之捷</span><br>
+        <span class="callout-label">品質優先序：</span><span class="sk">冰凍印記</span> → <span class="sk">冰霜之捷</span> → <span class="sk">狙擊</span>
+      </div>
+      <p><b>31 等</b>時你要換成 <span class="sk">冰霜射擊</span>，並把 <span class="sk">閃電之捷</span> 換成 <span class="sk">冰霜之捷</span>。</p>
+      <p>核心目標一樣：凍住 Boss，完美時機 <span class="sk">彈幕</span> 接 <span class="sk">狙擊</span>。（不擅長狙擊時機可把 <span class="sp">機會之窗 I</span> 換成 <span class="sp">沙漏<span class="en">（Hourglass）</span></span> 或 <span class="sp">元素專注</span>。）</p>
+      <div class="note"><span class="callout-label">Boss 連段：</span>Boss 出現前放 <span class="sk">冰鏃箭矢</span> → 施放 <span class="sk">冰凍印記</span> → 射 <span class="sk">冰霜射擊</span> 直到 Boss 凍結 → 凍結時 <span class="sk">彈幕</span> 接 <span class="sk">狙擊</span>。（此階段 <span class="sk">凍結齊射</span> 變成選用，用它凍 Boss 較快，但想減少按鍵可以丟掉。）</div>
+      <p><span class="callout-label">一般清怪：</span>用 <span class="sk">冰鏃箭矢</span>、<span class="sk">冰凍印記</span>（當額外增益）和 <span class="sk">冰霜射擊</span>。通常只有打稀有怪或大群怪才需要 <span class="sk">冰鏃箭矢</span>。</p>
+
+      <h4 class="sub2">天賦 / 武器切換 Passive Tree</h4>
+      <p>到 <b>31 等</b>時要設定你的武器切換（weapon swap）點數（第三章在叢林遺跡擊殺猴子後你應該有 10 點）。</p>
+      <p>很簡單：把 <span class="sk">冰凍印記</span> 放在武器組 2（weapon swap 2）並點下方的印記（mark）節點，其他所有技能都放武器組 1。（在技能選單點開技能詳情即可指派武器組。）</p>
+    </div>
+
+    <!-- b5 -->
+    <div class="lvlband" id="b5">
+      <h3>等級 <span class="b">42 – 59</span></h3>
+      <div class="req">支援寶石屬性需求：<span>力 Str 40</span><span>敏 Dex 40</span><span>智 Int 40</span> · 天賦點 Main 64 / 123（Set 1：3 / Set 2：6）</div>
+
+      <h4 class="sub2">技能寶石 Skill Gems</h4>
+      <table>
+        <thead><tr><th>#</th><th>主技能</th><th>支援寶石</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="gem-main"><span class="sk">冰霜射擊</span><span class="setbadge">Set 1</span><span class="en"> Ice Shot</span></td><td class="supports"><span class="sp">疾速攻擊 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span> <span class="x">·</span> <span class="sp">霜咬 II</span> <span class="x">·</span> <span class="sp">分岔</span></td></tr>
+          <tr><td>2</td><td class="gem-main"><span class="sk">狙擊</span><span class="setbadge">Set 1</span><span class="en"> Snipe</span></td><td class="supports"><span class="sp">集中範圍</span> <span class="x">·</span> <span class="sp">機會之窗 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span> <span class="x">·</span> <span class="sp">元素專注</span></td></tr>
+          <tr><td>3</td><td class="gem-main"><span class="sk">冰凍印記</span><span class="setbadge">Set 2</span><span class="en"> Freezing Mark</span></td><td class="supports"><span class="sp">蓄電印記</span> <span class="x">·</span> <span class="sp">延長持續時間 II</span> <span class="x">·</span> <span class="sp">永恆印記</span></td></tr>
+          <tr><td>4</td><td class="gem-main"><span class="sk">冰霜之捷</span><span class="en"> Herald of Ice</span></td><td class="supports"><span class="sp">增幅光環 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span> <span class="x">·</span> <span class="sp">元素專注</span></td></tr>
+          <tr><td>5</td><td class="gem-main"><span class="sk">彈幕</span><span class="setbadge">Set 1</span><span class="en"> Barrage</span></td><td class="supports"><span class="sp">冷卻時間恢復 I</span> <span class="x">·</span> <span class="sp">疾速施法 II</span></td></tr>
+          <tr><td>6</td><td class="gem-main"><span class="sk">冰鏃箭矢</span><span class="setbadge">Set 1</span><span class="en"> Ice-Tipped Arrows</span></td><td class="supports"><span class="sp">易怒 I</span> <span class="x">·</span> <span class="sp">元素武裝 II</span> <span class="x">·</span> <span class="sp">增幅光環 I</span></td></tr>
+          <tr><td>7</td><td class="gem-main"><span class="sk">戰鬥狂怒</span><span class="en"> Combat Frenzy</span></td><td class="supports"><span class="sp">充能滿盈 I</span></td></tr>
+          <tr><td>8</td><td class="gem-main"><span class="sk">風魔舞者</span><span class="en"> Wind Dancer</span></td><td class="supports"><span class="sp">擊退</span></td></tr>
+          <tr><td>9</td><td class="gem-main"><span class="sk">龍捲射擊</span><span class="setbadge">Set 1</span><span class="en"> Tornado Shot</span></td><td class="supports"><span class="sp">延長持續時間 II</span> <span class="x">·</span> <span class="sp">過剩 II</span> <span class="x">·</span> <span class="sp">疾速攻擊 II</span></td></tr>
+        </tbody>
+      </table>
+
+      <h4 class="sub2">裝備重點 Equipment</h4>
+      <p><b>弓 Bow：</b>你最後一次弓升級是 <b>46 等</b>的 <span class="it">砲火弓</span>。因為這個基底物理基礎值極高，你會非常想要一把帶高 %物理的弓，它幾乎勝過任何其他屬性組合。當然，若找不到帶 %物理的，就用高附加傷害的。這也不是硬性要求，任何高 DPS 的弓都很好用，<span class="it">砲火弓</span> 只是這個等級最適合製作的基底。</p>
+
+      <h4 class="sub2">寶石取得與運用 Skill Gem Notes</h4>
+      <div class="note">
+        <span class="callout-label">低階工匠石優先序：</span><span class="sk">狙擊</span> → <span class="sk">冰霜射擊</span> → <span class="sk">冰凍印記</span> → <span class="sk">冰霜之捷</span><br>
+        <span class="callout-label">品質優先序：</span><span class="sk">冰凍印記</span> → <span class="sk">冰霜之捷</span> → <span class="sk">狙擊</span>
+      </div>
+      <p>若你劇情期間掉了第二顆 <span class="cu">高階工匠石<span class="en">（Greater Jeweller's Orb）</span></span>，就用在 <span class="sk">冰霜射擊</span> 上接 <span class="sp">分岔<span class="en">（Fork）</span></span>。（第一顆給 <span class="sk">狙擊</span> 以提升 Boss 傷害。）</p>
+      <p>你的第一顆 5 級支援寶石應該是給 <span class="sk">冰凍印記</span> 的 <span class="sp">蓄電印記<span class="en">（Charged Mark）</span></span>，這會讓你對 Boss 穩定觸發感電（shock）以打出更高傷害。</p>
+      <p>核心目標一樣：凍 Boss，完美時機 <span class="sk">彈幕</span> 接 <span class="sk">狙擊</span>（不擅長時機可把 <span class="sp">機會之窗 I</span> 換成 <span class="sp">沙漏</span> 或 <span class="sp">元素專注</span>）。</p>
+      <div class="note"><span class="callout-label">Boss 連段：</span>Boss 出現前放 <span class="sk">冰鏃箭矢</span> → <span class="sk">冰凍印記</span> → 射 <span class="sk">冰霜射擊</span> 直到凍結 → 凍結時 <span class="sk">彈幕</span> 接 <span class="sk">狙擊</span>。</div>
+      <p><span class="callout-label">一般清怪：</span><span class="sk">冰鏃箭矢</span>、<span class="sk">冰凍印記</span>（額外增益）和 <span class="sk">冰霜射擊</span>；通常只有稀有怪或大群怪才需要冰鏃箭矢。</p>
+      <p><span class="sk">龍捲射擊</span> 清怪與額外 Boss 傷害皆可用；打 Boss 時在 Boss 生成前先把它放在 Boss 位置上。</p>
+
+      <h4 class="sub2">天賦 / 武器切換 Passive Tree</h4>
+      <p>武器切換設定同上段：到 31 等設定點數（第三章叢林遺跡殺猴子後有 10 點），<span class="sk">冰凍印記</span> 放武器組 2 並點下方印記節點，其餘技能放武器組 1。</p>
+    </div>
+
+    <!-- b6 -->
+    <div class="lvlband" id="b6">
+      <h3>等級 <span class="b">60+</span></h3>
+      <div class="req">支援寶石屬性需求：<span>力 Str 40</span><span>敏 Dex 40</span><span>智 Int 40</span> · 天賦點 Main 60 / 123（劇情末滿配）</div>
+      <p style="color:var(--tx-dim)">技能寶石與裝備配置與 <a href="#b5">lvl 42-59</a> <b>完全相同</b>，差別只在天賦點數已接近滿配（劇情尾聲）。請直接沿用上一段的寶石連結、支援寶石與 Boss / 清怪連段。跑完劇情後即切換到終局指南。</p>
+    </div>
+  </section>
+
+  <!-- 6. Quest Rewards -->
+  <section id="quest">
+    <h2 class="sec"><span class="num">6</span> 任務獎勵 Quest Rewards</h2>
+    <p style="color:var(--tx-dim);font-size:14px">以下為各章建議選擇的任務獎勵（在角色面板可查看已完成的任務）。獎勵專有名稱保留英文，效果已翻譯。</p>
+    <table>
+      <thead><tr><th>章節</th><th>地點 — 獎勵</th><th>效果</th></tr></thead>
+      <tbody>
+        <tr><td>第二章</td><td><span class="ar">泰坦之谷</span> — Medallion（獎章）</td><td>30% 增加 護符充能獲取（Charm Charges gained）<br>+1 護符欄位（Charm Slot）</td></tr>
+        <tr><td>第三章</td><td><span class="ar">劇毒墓穴</span> — Venom Draught（毒液藥劑）</td><td>25% 增加 暈眩閾值（Stun Threshold）</td></tr>
+        <tr><td>第四章</td><td><span class="ar">亡者之殿</span> — Tawhoa's Test</td><td>+5 敏捷（Dexterity）</td></tr>
+        <tr><td>第四章</td><td><span class="ar">廢棄監獄</span> — Goddess of Justice</td><td>30% 增加 藥劑的生命回復（Life Recovery from Flasks）</td></tr>
+        <tr><td>第四章</td><td><span class="ar">亡者之殿</span> — Tasalio's Test</td><td>+5% 冰抗（Cold Resistance）</td></tr>
+        <tr><td>第四章</td><td><span class="ar">亡者之殿</span> — Ngamahu's Test</td><td>+5% 火抗（Fire Resistance）</td></tr>
+        <tr><td>插曲 Interlude</td><td><span class="ar">奇瑪</span> — Tabana's Pillar</td><td>3% 增加 移動速度（Movement Speed）</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 7. How it Plays -->
+  <section id="howto">
+    <h2 class="sec"><span class="num">7</span> 玩法說明 How it Plays</h2>
+
+    <h3 class="sub">劇情中的任務獎勵（Quest Rewards in Campaign）</h3>
+    <ol>
+      <li>第二章 — Medallion（獎章）：增加護符充能獲取</li>
+      <li>第三章 — 毒液獎勵：暈眩閾值</li>
+      <li>第四章刺青（Tattoo）— 敏捷 / 冰抗 / 火抗</li>
+      <li>第四章監獄 — 藥劑的生命回復</li>
+      <li>插曲 — 可選 抗性、移動速度 或 全域防禦（隨時可免費更改，不必糾結）</li>
+      <li><b>新增</b> 第四章鯊魚鰭獎勵 = 取得 30% 閃避 / 護甲 / 能量護盾</li>
+    </ol>
+
+    <h4 class="sub2">來自聯盟機制（league mechanic）的重要劇情獎勵——這些是目前在啟用的聯盟機制中保證掉落的：</h4>
+    <ul>
+      <li><b>第一章：</b><span class="ar">不朽帝國之墓<span class="en">（Cemetery）</span></span> — 掉一顆 <span class="cu">富豪石<span class="en">（Regal）</span></span></li>
+      <li><b>第一章：</b><span class="ar">配偶的墓室<span class="en">（Tomb of the Consort）</span></span> — 隨機護身符（Amulet）</li>
+      <li><b>第一章：</b><span class="ar">獵場<span class="en">（Hunting Grounds）</span></span> — <span class="cu">崇高石<span class="en">（Exalted Orb）</span></span>（選用，但不錯）</li>
+      <li><b>第一章：</b><span class="ar">宅第壁壘<span class="en">（Manor Ramparts）</span></span> — 5 級技能寶石（選用）</li>
+      <li><b>第一章：</b><span class="ar">奧格姆宅第<span class="en">（Ogham Manor）</span></span> — <span class="cu">點金石<span class="en">（Alchemy Orb）</span></span>（對 16 等武器很有用）</li>
+      <li><b>第二章：</b><span class="ar">瓦斯提里郊區<span class="en">（Vastiri Outskirts）</span></span> — <span class="cu">崇高石</span></li>
+      <li><b>第二章：</b>乳齒象<span class="en">（Mastodon）</span> — <span class="cu">低階工匠石<span class="en">（Lesser Jeweller's Orb）</span></span> <span style="color:var(--red);font-weight:700">（不要跳過！）</span></li>
+      <li><b>第二章：</b><span class="ar">泰坦之谷<span class="en">（Valley of the Titans）</span></span> — 隨機傳奇（unique）（選用，但可能很好）</li>
+      <li><b>第四章：</b><span class="ar">尼加卡努<span class="en">（Ngakanu）</span></span> — <span class="cu">高階工匠石<span class="en">（Greater Jeweller's Orb）</span></span> <span style="color:var(--red);font-weight:700">（絕對不要跳過！）</span></li>
+    </ul>
+    <p style="color:var(--tx-dim)">一般來說，只要碰到聯盟機制大概都值得做；但我列的這些是「為了好獎勵你一定要做」的那幾個。</p>
+  </section>
+
+  <!-- Video -->
+  <section id="video">
+    <h2 class="sec"><span class="num">8</span> 影片指南 Video Guide</h2>
+    <p>原作者影片：<a href="https://www.youtube.com/watch?v=1etGRaQGGjM" target="_blank">How to Level Ice Shot Deadeye in 0.5 — Full Leveling Guide — Path of Exile 2（Fubgun）</a></p>
+    <p style="font-size:13.5px;color:var(--tx-faint)">原網站另提供「Build Planner Export → Download Build File」可直接把該段配置匯入遊戲；此功能需至原始頁面操作。</p>
+  </section>
+
+  <!-- Glossary -->
+  <section id="glossary">
+    <h2 class="sec"><span class="num">附</span> 術語對照表 Glossary（繁中 ↔ English）</h2>
+    <p style="color:var(--tx-dim);font-size:14px">譯名取自 <a href="https://poe2db.tw/tw/" target="_blank">poe2db.tw</a> 官方繁中在地化（已逐項查證）。</p>
+
+    <div class="gcat">職業 / 升華 Class &amp; Ascendancy</div>
+    <div class="gloss">
+      <div class="row"><span>遊俠</span><span class="e">Ranger</span></div>
+      <div class="row"><span>銳眼</span><span class="e">Deadeye</span></div>
+      <div class="row"><span>投射物近接專精</span><span class="e">Projectile Proximity Specialisation</span></div>
+      <div class="row"><span>無限彈藥</span><span class="e">Endless Munitions</span></div>
+      <div class="row"><span>集風</span><span class="e">Gathering Winds</span></div>
+    </div>
+
+    <div class="gcat">主動技能 Active Skills</div>
+    <div class="gloss">
+      <div class="row"><span>冰霜射擊</span><span class="e">Ice Shot</span></div>
+      <div class="row"><span>閃電箭矢</span><span class="e">Lightning Arrow</span></div>
+      <div class="row"><span>雷霆之杖</span><span class="e">Lightning Rod</span></div>
+      <div class="row"><span>寒霜爆</span><span class="e">Frost Bomb</span></div>
+      <div class="row"><span>彈幕</span><span class="e">Barrage</span></div>
+      <div class="row"><span>冰鏃箭矢</span><span class="e">Ice-Tipped Arrows</span></div>
+      <div class="row"><span>猛撲</span><span class="e">Pounce</span></div>
+      <div class="row"><span>狙擊</span><span class="e">Snipe</span></div>
+      <div class="row"><span>冰凍印記</span><span class="e">Freezing Mark</span></div>
+      <div class="row"><span>凍結齊射</span><span class="e">Freezing Salvo</span></div>
+      <div class="row"><span>逃脫之矢</span><span class="e">Escape Shot</span></div>
+      <div class="row"><span>龍捲射擊</span><span class="e">Tornado Shot</span></div>
+      <div class="row"><span>戰鬥狂怒</span><span class="e">Combat Frenzy</span></div>
+      <div class="row"><span>風魔舞者</span><span class="e">Wind Dancer</span></div>
+      <div class="row"><span>閃電之捷</span><span class="e">Herald of Thunder</span></div>
+      <div class="row"><span>冰霜之捷</span><span class="e">Herald of Ice</span></div>
+      <div class="row"><span>冰雹（效果）</span><span class="e">Hail</span></div>
+    </div>
+
+    <div class="gcat">支援寶石 Support Gems</div>
+    <div class="gloss">
+      <div class="row"><span>疾速攻擊</span><span class="e">Rapid Attacks</span></div>
+      <div class="row"><span>元素武裝</span><span class="e">Elemental Armament</span></div>
+      <div class="row"><span>集中範圍</span><span class="e">Concentrated Area</span></div>
+      <div class="row"><span>增幅光環</span><span class="e">Magnified Area</span></div>
+      <div class="row"><span>機會之窗</span><span class="e">Window of Opportunity</span></div>
+      <div class="row"><span>延長持續時間</span><span class="e">Prolonged Duration</span></div>
+      <div class="row"><span>霜咬</span><span class="e">Ice Bite</span></div>
+      <div class="row"><span>汲取印記</span><span class="e">Mark of Siphoning</span></div>
+      <div class="row"><span>永恆印記</span><span class="e">Eternal Mark</span></div>
+      <div class="row"><span>冷卻時間恢復</span><span class="e">Cooldown Recovery</span></div>
+      <div class="row"><span>元素專注</span><span class="e">Elemental Focus</span></div>
+      <div class="row"><span>沙漏</span><span class="e">Hourglass</span></div>
+      <div class="row"><span>蓄電印記</span><span class="e">Charged Mark</span></div>
+      <div class="row"><span>疾速施法</span><span class="e">Rapid Casting</span></div>
+      <div class="row"><span>易怒</span><span class="e">Short Fuse</span></div>
+      <div class="row"><span>充能滿盈</span><span class="e">Charge Profusion</span></div>
+      <div class="row"><span>擊退</span><span class="e">Knockback</span></div>
+      <div class="row"><span>過剩</span><span class="e">Overabundance</span></div>
+      <div class="row"><span>分岔</span><span class="e">Fork</span></div>
+      <div class="row"><span>冰凍</span><span class="e">Freeze</span></div>
+    </div>
+
+    <div class="gcat">弓基底 Bow Bases</div>
+    <div class="gloss">
+      <div class="row"><span>守護者之弓</span><span class="e">Warden Bow</span></div>
+      <div class="row"><span>反曲弓</span><span class="e">Recurve Bow</span></div>
+      <div class="row"><span>短弓</span><span class="e">Shortbow</span></div>
+      <div class="row"><span>雙弦弓</span><span class="e">Dualstring Bow</span></div>
+      <div class="row"><span>教徒之弓</span><span class="e">Cultist Bow</span></div>
+      <div class="row"><span>砲火弓</span><span class="e">Artillery Bow</span></div>
+      <div class="row"><span>藍玉護符</span><span class="e">Sapphire Charm</span></div>
+    </div>
+
+    <div class="gcat">通貨 Currency</div>
+    <div class="gloss">
+      <div class="row"><span>崇高石</span><span class="e">Exalted Orb</span></div>
+      <div class="row"><span>富豪石</span><span class="e">Regal Orb</span></div>
+      <div class="row"><span>點金石</span><span class="e">Orb of Alchemy</span></div>
+      <div class="row"><span>蛻變石</span><span class="e">Orb of Transmutation</span></div>
+      <div class="row"><span>增幅石</span><span class="e">Orb of Augmentation</span></div>
+      <div class="row"><span>巧匠石</span><span class="e">Artificer's Orb</span></div>
+      <div class="row"><span>低階工匠石</span><span class="e">Lesser Jeweller's Orb</span></div>
+      <div class="row"><span>高階工匠石</span><span class="e">Greater Jeweller's Orb</span></div>
+      <div class="row"><span>磨刀石</span><span class="e">Blacksmith's Whetstone</span></div>
+      <div class="row"><span>鍛鐵符文</span><span class="e">Iron Rune</span></div>
+      <div class="row"><span>精髓</span><span class="e">Essence</span></div>
+    </div>
+
+    <div class="gcat">地區 Areas</div>
+    <div class="gloss">
+      <div class="row"><span>泥沼陋居</span><span class="e">Mud Burrow</span></div>
+      <div class="row"><span>皆伐</span><span class="e">Clearfell</span></div>
+      <div class="row"><span>葛瑞爾林</span><span class="e">The Grelwood</span></div>
+      <div class="row"><span>赤谷</span><span class="e">The Red Vale</span></div>
+      <div class="row"><span>不朽帝國之墓</span><span class="e">Cemetery of the Eternals</span></div>
+      <div class="row"><span>配偶的墓室</span><span class="e">Tomb of the Consort</span></div>
+      <div class="row"><span>獵場</span><span class="e">Hunting Grounds</span></div>
+      <div class="row"><span>宅第壁壘</span><span class="e">The Manor Ramparts</span></div>
+      <div class="row"><span>奧格姆宅第</span><span class="e">Ogham Manor</span></div>
+      <div class="row"><span>瓦斯提里郊區</span><span class="e">Vastiri Outskirts</span></div>
+      <div class="row"><span>泰坦之谷</span><span class="e">Valley of the Titans</span></div>
+      <div class="row"><span>劇毒墓穴</span><span class="e">The Venom Crypts</span></div>
+      <div class="row"><span>叢林遺跡</span><span class="e">Jungle Ruins</span></div>
+      <div class="row"><span>亡者之殿</span><span class="e">Halls of the Dead</span></div>
+      <div class="row"><span>廢棄監獄</span><span class="e">Abandoned Prison</span></div>
+      <div class="row"><span>奇瑪</span><span class="e">Qimah</span></div>
+      <div class="row"><span>尼加卡努</span><span class="e">Ngakanu</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="disc">
+      <b>說明：</b>本文為 mobalytics.gg 上 Fubgun 之「0.5 Ice Shot Deadeye Leveling Guide」完整繁體中文翻譯。遊戲術語譯名逐項查證自 poe2db.tw 官方在地化；正規式（vendor regex）、聯盟版本號、數值、等級門檻一律保留原文以確保遊戲內可直接套用。「冷女巫 / 小屋女巫 / 鏽王」等為原作者對頭目的口語暱稱，非官方名稱。商品名與部分任務獎勵專有名（Medallion、Venom Draught、Tawhoa's/Tasalio's/Ngamahu's Test、Goddess of Justice、Tabana's Pillar）poe2db 無對應頁面，保留英文並翻譯其效果。
+    </div>
+    <p>原文版權屬 Mobalytics 與作者 Fubgun。本翻譯僅供繁中玩家學習參考之用。</p>
+  </footer>
+
+</main>
+
+<aside>
+  <nav class="toc">
+    <h5>目錄</h5>
+    <ol>
+      <li><a href="#overview">1. 總覽 Overview</a></li>
+      <li><a href="#variants">2. 版本分段</a></li>
+      <li><a href="#gear-gems">3-5. 裝備 / 寶石 / 天賦</a></li>
+      <li><a href="#b1" style="padding-left:18px;font-size:12.5px">· lvl 1-14</a></li>
+      <li><a href="#b2" style="padding-left:18px;font-size:12.5px">· lvl 15-23</a></li>
+      <li><a href="#b3" style="padding-left:18px;font-size:12.5px">· lvl 24-30</a></li>
+      <li><a href="#b4" style="padding-left:18px;font-size:12.5px">· lvl 31-41</a></li>
+      <li><a href="#b5" style="padding-left:18px;font-size:12.5px">· lvl 42-59</a></li>
+      <li><a href="#b6" style="padding-left:18px;font-size:12.5px">· lvl 60+</a></li>
+      <li><a href="#quest">6. 任務獎勵</a></li>
+      <li><a href="#howto">7. 玩法說明</a></li>
+      <li><a href="#video">8. 影片指南</a></li>
+      <li><a href="#glossary">附. 術語對照表</a></li>
+    </ol>
+  </nav>
+</aside>
+
+</div>
+</div>
+
+</body>
+</html>
